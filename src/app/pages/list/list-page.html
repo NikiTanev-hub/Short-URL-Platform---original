@@ -1,0 +1,24 @@
+<section style="background-color: #f0f8ff; padding: 20px; text-align: center; font-family: Arial, sans-serif;">
+<h1 style="color: #1e90ff; margin-bottom: 10px;">List of Items</h1>
+<p style="color: #333; margin-bottom: 20px;">Here are all the items created in the system:</p>
+
+<table border="1" cellpadding="10" cellspacing="0" style="margin: 0 auto; border-collapse: collapse; background-color: #ffffff;">
+<thead>
+<tr style="background-color: #1e90ff; color: #fff;">
+<th>ID</th>
+<th>Name</th>
+<th>Base</th>
+<th>Short</th>
+</tr>
+</thead>
+<tbody>
+<tr *ngFor="let item of items">
+<td>{{ item.id }}</td>
+<td>{{ item.name }}</td>
+<td>{{ item.base }}</td>
+<td>{{ item.short }}</td>
+</tr>
+</tbody>
+</table>
+</section>
+

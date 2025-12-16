@@ -1,0 +1,9 @@
+<div class="short-url-container">
+  
+  <h2>Create Short URL</h2>
+  
+  <input [(ngModel)]="longUrl" placeholder="Enter URL" />
+  <button (click)="generateShortUrl()">Generate Short URL</button>
+
+  <p *ngIf="shortUrl">Short URL: {{ shortUrl }}</p>
+</div>
